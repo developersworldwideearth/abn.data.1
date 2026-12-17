@@ -1,0 +1,406 @@
+{
+  "dook": {
+    "id": "dook",
+    "label": "Dook",
+    "description": "DOOK polished white-card theme: purple #7C6CFF on #F5F5F7, rounded icons, elevated cards.",
+    "tokens": {
+      "colors": {
+        "primary": "#7C6CFF",
+        "on_primary": "#FFFFFF",
+        "surface": "#F5F5F7",
+        "on_surface": "#1D1D1F",
+        "muted": "#636366",
+        "border": "#E8E8ED",
+        "danger": "#FF3B30",
+        "success": "#34C759",
+        "warning": "#F59E0B"
+      },
+      "dark": {
+        "primary": "#B9AFFF",
+        "on_primary": "#18133A",
+        "surface": "#121216",
+        "on_surface": "#F5F5F7",
+        "muted": "#A1A1AA",
+        "border": "#2A2A32",
+        "danger": "#FF6961",
+        "success": "#30D158",
+        "warning": "#FFB340"
+      },
+      "radius": {
+        "sm": 12,
+        "md": 20,
+        "lg": 30
+      },
+      "spacing": {
+        "xs": 4,
+        "sm": 8,
+        "md": 20,
+        "lg": 24
+      },
+      "type": {
+        "family": ".SF Pro Text",
+        "base": 14,
+        "scale": 1,
+        "bodyWeight": 400,
+        "titleWeight": 600,
+        "tracking": 0
+      },
+      "density": "comfortable",
+      "icons": {
+        "set": "rounded",
+        "size": 20
+      },
+      "elevation": {
+        "sm": 0,
+        "md": 1,
+        "lg": 4
+      },
+      "motion": {
+        "fast": 180,
+        "base": 280,
+        "slow": 420,
+        "easing": "decelerate"
+      },
+      "variants": {
+        "button": "solid",
+        "card": "elevated",
+        "list": "card"
+      }
+    }
+  },
+  "vela": {
+    "id": "vela",
+    "label": "Vela",
+    "description": "Warm terracotta on cream, generous spacing, elevated cards.",
+    "tokens": {
+      "colors": {
+        "primary": "#B85C38",
+        "on_primary": "#FFFFFF",
+        "surface": "#FBF7F0",
+        "on_surface": "#1E1B18",
+        "muted": "#7B7066",
+        "border": "#E7DCCD",
+        "danger": "#B3394B",
+        "success": "#2F7D5C",
+        "warning": "#A96A18"
+      },
+      "dark": {
+        "primary": "#F29B78",
+        "on_primary": "#2B1108",
+        "surface": "#14110F",
+        "on_surface": "#F8F1E9",
+        "muted": "#B8ACA0",
+        "border": "#332B25",
+        "danger": "#FF8C9A",
+        "success": "#7AD1A7",
+        "warning": "#E8BE6A"
+      },
+      "radius": {
+        "sm": 12,
+        "md": 20,
+        "lg": 28
+      },
+      "spacing": {
+        "xs": 4,
+        "sm": 8,
+        "md": 16,
+        "lg": 24
+      },
+      "type": {
+        "family": "Roboto",
+        "base": 15,
+        "scale": 1,
+        "bodyWeight": 500,
+        "titleWeight": 700,
+        "tracking": 0
+      },
+      "density": "comfortable",
+      "icons": {
+        "set": "rounded",
+        "size": 22
+      },
+      "elevation": {
+        "sm": 0,
+        "md": 1,
+        "lg": 4
+      },
+      "motion": {
+        "fast": 120,
+        "base": 200,
+        "slow": 320,
+        "easing": "emphasized"
+      },
+      "variants": {
+        "button": "solid",
+        "card": "elevated",
+        "list": "card"
+      }
+    }
+  },
+  "slate": {
+    "id": "slate",
+    "label": "Slate",
+    "description": "Cool steel blue, compact spacing, sharp icons, outline buttons.",
+    "tokens": {
+      "colors": {
+        "primary": "#1F4E79",
+        "on_primary": "#FFFFFF",
+        "surface": "#F7F8FA",
+        "on_surface": "#111820",
+        "muted": "#5F6B76",
+        "border": "#DCE2E8",
+        "danger": "#B42318",
+        "success": "#1B7F5C",
+        "warning": "#A15C00"
+      },
+      "dark": {
+        "primary": "#7FB5E6",
+        "on_primary": "#072033",
+        "surface": "#0D141B",
+        "on_surface": "#EEF3F8",
+        "muted": "#A3B1BF",
+        "border": "#273441",
+        "danger": "#FF8A80",
+        "success": "#63D3A4",
+        "warning": "#F0C36A"
+      },
+      "radius": {
+        "sm": 4,
+        "md": 8,
+        "lg": 12
+      },
+      "spacing": {
+        "xs": 3,
+        "sm": 6,
+        "md": 12,
+        "lg": 18
+      },
+      "type": {
+        "family": "Roboto",
+        "base": 14,
+        "scale": 1,
+        "bodyWeight": 500,
+        "titleWeight": 700,
+        "tracking": 0
+      },
+      "density": "compact",
+      "icons": {
+        "set": "sharp",
+        "size": 20
+      },
+      "elevation": {
+        "sm": 0,
+        "md": 1,
+        "lg": 3
+      },
+      "motion": {
+        "fast": 100,
+        "base": 160,
+        "slow": 240,
+        "easing": "standard"
+      },
+      "variants": {
+        "button": "outline",
+        "card": "flat",
+        "list": "plain"
+      }
+    }
+  },
+  "bca": {
+    "id": "bca",
+    "label": "BCA",
+    "description": "V04 design system: red #B31217, white shell, #F4F7FA canvas, Roboto.",
+    "tokens": {
+      "colors": {
+        "primary": "#B31217",
+        "on_primary": "#FFFFFF",
+        "primary_hover": "#8F1015",
+        "primary_active": "#7A0C10",
+        "primary_soft": "#FFF2F2",
+        "primary_border": "#FF8181",
+        "accent": "#D6A93A",
+        "on_accent": "#1D1F24",
+        "navy": "#0B1C31",
+        "surface": "#F4F7FA",
+        "card": "#FFFFFF",
+        "on_surface": "#111111",
+        "muted": "#4A4A4A",
+        "faint": "#737373",
+        "border": "#ECECEC",
+        "input_bg": "#F7F7F7",
+        "input_border": "#D6D6D6",
+        "success": "#208F3F",
+        "success_bg": "#E7F5EC",
+        "success_border": "#E7F5EC",
+        "warning": "#ED6D03",
+        "warning_bg": "#FFF3EA",
+        "warning_border": "#FFF3EA",
+        "danger": "#E8362D",
+        "danger_bg": "#FFF1F0",
+        "danger_border": "#FFF1F0",
+        "info": "#006FE8",
+        "info_bg": "#E5F1FF",
+        "info_border": "#E5F1FF",
+        "neutral": "#4A4A4A",
+        "neutral_bg": "#EFEFEF",
+        "link": "#006FE8",
+        "link_hover": "#005ED2",
+        "required": "#CE1414",
+        "header_bg": "#FFFFFF",
+        "header_fg": "#111111",
+        "header_muted": "#4A4A4A",
+        "header_search_bg": "#F4F5F7",
+        "header_search_fg": "#9AA1A9",
+        "sidebar_bg": "#FFFFFF",
+        "sidebar_border": "#ECECEC",
+        "footer_bg": "#262626",
+        "footer_fg": "#D9D9D9",
+        "table_head_bg": "#F4F7FA",
+        "table_select_bg": "#FFF3F3",
+        "fill_soft": "#F5F5F5",
+        "fill_cool": "#F9FAFB",
+        "skeleton": "#EFEFEF",
+        "badge_dark_bg": "#0B1C31",
+        "badge_dark_text": "#E8EDF3",
+        "checkbox": "#2563EB"
+      },
+      "dark": {
+        "primary": "#FF6B6B",
+        "on_primary": "#1A0909",
+        "primary_hover": "#FF8585",
+        "primary_active": "#F25A5A",
+        "primary_soft": "#2C1518",
+        "primary_border": "#B84A4F",
+        "accent": "#D6A93A",
+        "on_accent": "#1D1F24",
+        "navy": "#93A7BF",
+        "surface": "#0E131A",
+        "card": "#171E27",
+        "on_surface": "#F2F5F8",
+        "muted": "#B0BAC6",
+        "faint": "#8C97A6",
+        "border": "#2A3441",
+        "input_bg": "#111821",
+        "input_border": "#5E6E82",
+        "success": "#4CD07D",
+        "success_bg": "#12301F",
+        "success_border": "#1E4A2E",
+        "warning": "#FFB54D",
+        "warning_bg": "#3A2A12",
+        "warning_border": "#6A4A1E",
+        "danger": "#FF7B72",
+        "danger_bg": "#3A1D22",
+        "danger_border": "#6B3238",
+        "info": "#6CB6FF",
+        "info_bg": "#122A44",
+        "info_border": "#28527D",
+        "neutral": "#B8C2CE",
+        "neutral_bg": "#232C37",
+        "link": "#6CB6FF",
+        "link_hover": "#8BC7FF",
+        "required": "#FF8A80",
+        "header_bg": "#121922",
+        "header_fg": "#F2F5F8",
+        "header_muted": "#B0BAC6",
+        "header_search_bg": "#1D2632",
+        "header_search_fg": "#9AA7B8",
+        "sidebar_bg": "#121922",
+        "sidebar_border": "#2A3441",
+        "footer_bg": "#0B1016",
+        "footer_fg": "#C7D0DB",
+        "table_head_bg": "#121922",
+        "table_select_bg": "#2B1A1D",
+        "fill_soft": "#1D2530",
+        "fill_cool": "#141B24",
+        "skeleton": "#242E3A",
+        "badge_dark_bg": "#243040",
+        "badge_dark_text": "#E8EDF3",
+        "checkbox": "#6CB6FF"
+      },
+      "radius": {
+        "xs": 2,
+        "sm": 6,
+        "md": 8,
+        "lg": 12,
+        "xl": 16,
+        "full": 9999
+      },
+      "spacing": {
+        "xs": 4,
+        "sm": 8,
+        "md": 12,
+        "lg": 16,
+        "xl": 20,
+        "2xl": 24,
+        "3xl": 32
+      },
+      "type": {
+        "family": "Roboto",
+        "base": 15,
+        "scale": 1,
+        "bodyWeight": 400,
+        "titleWeight": 600,
+        "tracking": 0,
+        "roles": {
+          "display": {
+            "size": 24,
+            "weight": 600
+          },
+          "pageTitle": {
+            "size": 20,
+            "weight": 700
+          },
+          "heading": {
+            "size": 18,
+            "weight": 600
+          },
+          "cardTitle": {
+            "size": 15,
+            "weight": 600
+          },
+          "label": {
+            "size": 14,
+            "weight": 500
+          },
+          "body": {
+            "size": 15,
+            "weight": 400
+          },
+          "meta": {
+            "size": 13,
+            "weight": 400
+          },
+          "badge": {
+            "size": 12,
+            "weight": 500
+          },
+          "button": {
+            "size": 14,
+            "weight": 500
+          }
+        }
+      },
+      "density": "comfortable",
+      "icons": {
+        "set": "outlined",
+        "size": 20
+      },
+      "elevation": {
+        "sm": 0,
+        "md": 1,
+        "lg": 4
+      },
+      "motion": {
+        "fast": 120,
+        "base": 200,
+        "slow": 320,
+        "easing": "standard"
+      },
+      "variants": {
+        "button": "solid",
+        "card": "elevated",
+        "list": "plain"
+      }
+    }
+  }
+}
